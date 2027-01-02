@@ -1,16 +1,46 @@
 {
   "alert_sent": false,
-  "alert_state": "HEALTHY",
+  "alert_state": "DOWN",
   "consecutive_degraded": 0,
-  "consecutive_down": 1,
+  "consecutive_down": 2,
   "consecutive_failures": 0,
   "consecutive_healthy": 0,
   "consecutive_successes": 0,
-  "failed_checks_during_incident": 1,
+  "failed_checks_during_incident": 2,
   "incident_start": "2027-01-02 04:45:32 UTC",
-  "last_failed_check": "2027-01-02 04:45:32 UTC",
+  "last_failed_check": "2027-01-02 11:47:57 UTC",
   "last_successful_check": "2027-01-01 23:55:17 UTC",
   "latest_check": {
+    "api": {
+      "error": "Request timed out after 10.0s: HTTPSConnectionPool(host='hamnama.net', port=443): Max retries exceeded with url: /api/health (Caused by ConnectTimeoutError(<HTTPSConnection(host='hamnama.net', port=443) at 0x7fe47421bd10>, 'Connection to hamnama.net timed out. (connect timeout=10.0)'))",
+      "error_type": "timeout",
+      "final_url": null,
+      "json_summary": null,
+      "redirect_count": 0,
+      "redirect_history": [],
+      "response_time_ms": 10214.4,
+      "status_code": null,
+      "status_text": null,
+      "success": false,
+      "url": "https://hamnama.net/api/health"
+    },
+    "homepage": {
+      "error": "Request timed out after 10.0s: HTTPSConnectionPool(host='hamnama.net', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='hamnama.net', port=443) at 0x7fe4742c1010>, 'Connection to hamnama.net timed out. (connect timeout=10.0)'))",
+      "error_type": "timeout",
+      "final_url": null,
+      "json_summary": null,
+      "redirect_count": 0,
+      "redirect_history": [],
+      "response_time_ms": 10108.0,
+      "status_code": null,
+      "status_text": null,
+      "success": false,
+      "url": "https://hamnama.net"
+    },
+    "overall": "DOWN",
+    "timestamp": "2027-01-02 11:47:57 UTC"
+  },
+  "previous_check": {
     "api": {
       "error": "Request timed out after 10.0s: HTTPSConnectionPool(host='hamnama.net', port=443): Max retries exceeded with url: /api/health (Caused by ConnectTimeoutError(<HTTPSConnection(host='hamnama.net', port=443) at 0x7f6a3aa49760>, 'Connection to hamnama.net timed out. (connect timeout=10.0)'))",
       "error_type": "timeout",
@@ -39,36 +69,6 @@
     },
     "overall": "DOWN",
     "timestamp": "2027-01-02 04:45:32 UTC"
-  },
-  "previous_check": {
-    "api": {
-      "error": null,
-      "error_type": null,
-      "final_url": "https://hamnama.net/api/health",
-      "json_summary": null,
-      "redirect_count": 0,
-      "redirect_history": [],
-      "response_time_ms": 916.9,
-      "status_code": 200,
-      "status_text": "OK",
-      "success": true,
-      "url": "https://hamnama.net/api/health"
-    },
-    "homepage": {
-      "error": null,
-      "error_type": null,
-      "final_url": "https://hamnama.net/",
-      "json_summary": null,
-      "redirect_count": 0,
-      "redirect_history": [],
-      "response_time_ms": 825.4,
-      "status_code": 200,
-      "status_text": "OK",
-      "success": true,
-      "url": "https://hamnama.net"
-    },
-    "overall": "HEALTHY",
-    "timestamp": "2027-01-01 23:55:17 UTC"
   },
   "subscribers": [
     1992916962,
